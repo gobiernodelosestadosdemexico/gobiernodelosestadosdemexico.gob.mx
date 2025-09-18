@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Permiso de Vehículos Activo</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+        
+        .container {
+            background-color: white;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+            padding: 40px;
+            text-align: center;
+            max-width: 900px;
+            width: 100%;
+        }
+        
+        .status-badge {
+            background-color: #4CAF50;
+            color: white;
+            font-weight: bold;
+            padding: 10px 20px;
+            border-radius: 50px;
+            display: inline-block;
+            margin-bottom: 30px;
+            font-size: 1.2rem;
+        }
+        
+        .message {
+            font-size: 2.5rem;
+            font-weight: bold;
+            color: #2c3e50;
+            margin-bottom: 40px;
+            line-height: 1.3;
+        }
+        
+        .vehicles {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+        
+        .vehicle {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        
+        .vehicle-icon {
+            font-size: 5rem;
+            margin-bottom: 10px;
+        }
+        
+        .days-counter {
+            background-color: #f8f9fa;
+            border-radius: 15px;
+            padding: 20px;
+            font-size: 1.8rem;
+            font-weight: bold;
+            color: #3498db;
+            display: inline-block;
+        }
+        
+        @media (max-width: 768px) {
+            .message {
+                font-size: 1.8rem;
+            }
+            
+            .vehicle-icon {
+                font-size: 4rem;
+            }
+            
+            .days-counter {
+                font-size: 1.5rem;
+            }
+            
+            .container {
+                padding: 25px;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .message {
+                font-size: 1.5rem;
+            }
+            
+            .vehicle-icon {
+                font-size: 3rem;
+            }
+            
+            .days-counter {
+                font-size: 1.2rem;
+            }
+            
+            .vehicles {
+                gap: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="status-badge">ACTIVO</div>
+        
+        <div class="message">
+            TU PERMISO ESTÁ ACTIVO Y ES VÁLIDO POR 30 DÍAS
+        </div>
+        
+        <div class="vehicles">
+            <div class="vehicle">
+                <div class="vehicle-icon">🚗</div>
+            </div>
+            <div class="vehicle">
+                <div class="vehicle-icon">🏍️</div>
+            </div>
+        </div>
+        
+        <div class="days-counter">
+            30 DÍAS RESTANTES
+        </div>
+    </div>
+</body>
+</html>
